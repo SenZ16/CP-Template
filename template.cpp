@@ -1,3 +1,4 @@
+// Pre-published template: https://github.com/SenZ16/CP-Template
 
 #include <bits/stdc++.h>
 using namespace std;
